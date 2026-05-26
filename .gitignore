@@ -1,0 +1,19 @@
+# Entorno virtual de Python
+.venv/
+venv/
+ENV/
+env/
+
+# Configuraciones de IDE
+.idea/
+.vscode/
+
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Archivos del sistema y temporales
+.DS_Store
+Thumbs.db
+desktop.ini
